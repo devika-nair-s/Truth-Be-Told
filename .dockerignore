@@ -1,0 +1,13 @@
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+.git/
+.env
+.local/
+dist/
+*.log
+.github/
+attached_assets/
+*.md
+!README.md

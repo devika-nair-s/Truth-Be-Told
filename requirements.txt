@@ -1,0 +1,95 @@
+# ============================================================================
+# TruthGuardAI - Python Dependencies
+# ============================================================================
+# This file contains all Python package dependencies required for both
+# frontend integration and backend services.
+# ============================================================================
+
+# ============================================================================
+# CORE WEB FRAMEWORK
+# ============================================================================
+Flask>=3.0.0                          # Lightweight WSGI web application framework
+Flask-CORS>=4.0.0                     # Handle Cross Origin Resource Sharing
+Werkzeug>=3.0.0                       # WSGI utility library for Python web development
+
+# ============================================================================
+# AI & MACHINE LEARNING - CrewAI Ecosystem
+# ============================================================================
+crewai[google-genai]==1.6.0            # Multi-agent AI orchestration framework + Gemini provider
+google-generativeai>=0.7.0            # Google Generative AI API client
+litellm>=1.0.0                        # LLM proxy used by crewai for Gemini
+langchain>=0.1.0                      # LLM and data augmented applications
+langchain-community>=0.1.0            # Community contributed integrations for LangChain
+pydantic>=2.0.0                       # Data validation using Python type annotations
+pydantic-core>=2.0.0                  # Core validation logic for Pydantic
+
+# ============================================================================
+# LLM PROVIDERS & NLP PROCESSING
+# ============================================================================
+openai>=1.0.0                         # OpenAI API client (fallback support)
+anthropic>=0.30.0                     # Anthropic Claude API client
+httpx>=0.24.1                         # Modern HTTP client library
+
+# ============================================================================
+# DATA PROCESSING & ANALYSIS
+# ============================================================================
+pandas>=2.0.0                         # Data manipulation and analysis
+numpy>=1.24.0                         # Numerical computing library
+requests>=2.31.0                      # HTTP library for Python
+urllib3>=2.0.0                        # HTTP client for Python
+
+# ============================================================================
+# DATABASE & ORM
+# ============================================================================
+sqlalchemy>=2.0.0                     # Python SQL toolkit and Object Relational Mapper
+pymongo>=4.5.0                        # MongoDB driver for Python
+python-dateutil>=2.8.2                # Extensions to the datetime module
+
+# ============================================================================
+# ASYNC & CONCURRENCY
+# ============================================================================
+aiohttp>=3.8.5                        # Async HTTP client/server
+aiofiles>=23.2.0                      # File operations for asyncio
+
+# ============================================================================
+# DATA VALIDATION & SERIALIZATION
+# ============================================================================
+jsonschema>=4.20.0                    # JSON Schema validation library (loosened to avoid resolver conflicts)
+ruamel.yaml==0.17.32                  # YAML parser and emitter
+python-multipart>=0.0.9               # Streaming multipart parser (loosened to satisfy mcp)
+
+# ============================================================================
+# SECURITY & AUTHENTICATION
+# ============================================================================
+cryptography>=41.0.0                  # Cryptographic recipes and primitives
+PyJWT>=2.8.0                          # JSON Web Token implementation
+
+# ============================================================================
+# TEXT & CONTENT PROCESSING
+# ============================================================================
+bleach>=6.0.0                         # HTML sanitizer
+markupsafe>=2.1.0                     # String utilities for text processing
+python-slugify>=8.0.0                 # Converts unicode strings to slugs
+
+# ============================================================================
+# UTILITIES & HELPERS
+# ============================================================================
+pytz>=2023.3                          # World timezone definitions
+python-decouple>=3.8                  # Strict separation of settings from code
+cachetools>=5.3.0                     # Extensible memoization decorators and utilities
+colorama>=0.4.6                       # Terminal colored output
+
+# ============================================================================
+# DEVELOPMENT & TESTING
+# ============================================================================
+pytest>=7.4.0                         # Testing framework
+pytest-cov>=4.1.0                     # Coverage plugin for pytest
+pytest-asyncio>=0.21.0                # Pytest support for async tests
+black>=23.9.0                         # Python code formatter
+flake8>=6.0.0                         # Style guide enforcement
+isort>=5.12.0                         # Python import sorting utility
+
+# ============================================================================
+# PRODUCTION SERVER
+# ============================================================================
+gunicorn>=21.2.0                      # WSGI HTTP Server for production

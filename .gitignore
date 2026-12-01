@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment files and credentials
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+service-account*.json
+
+# Local editor settings
+.vscode/
+.idea/
+
+# Node
+node_modules/
+
+# Build output
+dist/
+
+# System
+.local/
+.DS_Store
+
+# Logs
+*.log
+
+# Database
+*.db
+*.sqlite3
